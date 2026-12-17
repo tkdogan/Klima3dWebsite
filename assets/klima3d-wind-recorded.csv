@@ -1,0 +1,16 @@
+case,title,group,n,fac2,hit,nmse,r,profile,beats
+A,1:1:2 building,split fibre,186,0.79,0.63,0.2,0.65,0.23,True
+B,1:4:4 slab,split fibre,224,0.76,0.55,0.19,0.81,0.43,True
+C,3×3 block array,thermistor,1080,0.66,0.28,0.4,0.14,0.17,False
+D,high-rise in blocks,split fibre,33,0.61,0.33,0.57,0.44,0.63,True
+D,high-rise in blocks,thermistor,198,0.44,0.16,0.79,0.27,0.18,False
+E,Niigata,thermistor,2560,0.6,0.25,0.44,0.44,0.58,True
+F,Shinjuku,field cup,208,0.68,0.34,0.34,0.39,0.27,False
+F,Shinjuku,thermistor,264,0.74,0.48,0.23,0.47,0.18,False
+G,tree belt,field sonic,28,0.79,0.0,0.35,0.23,0.37,True
+H,1:1:2 building,split fibre,826,0.64,0.38,0.28,0.73,0.37,True
+I,cube,LDV,91,0.81,0.76,0.09,0.79,0.18,True
+J,"1:1:2, heated floor",split fibre,444,0.81,0.56,0.22,0.62,0.26,True
+K,9×9 cubes,split fibre,203,0.7,0.32,0.19,0.97,0.28,True
+L,"9×14 cubes, heated floor",split fibre,344,0.83,0.54,0.09,0.88,0.15,True
+M,Atsugi campus,split fibre,15,0.73,0.4,0.63,0.4,1.77,True

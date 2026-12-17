@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outdoor climate analysis · Klima3D</title><meta name="description" content="Klima3D software documentation for solar radiation, surface temperature, wind and outdoor thermal comfort."><meta name="color-scheme" content="light dark"><link rel="canonical" href="https://klima3d.com/"><link rel="icon" href="./assets/mark.svg?v=3171bcc03f" type="image/svg+xml"><link rel="stylesheet" href="./assets/site.css?v=3171bcc03f"><script>try{document.documentElement.dataset.theme=localStorage.getItem('klima3d-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script><script src="./assets/site.js?v=3171bcc03f" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header><div class="nav-wrap"><a class="brand" href="./index.html" aria-label="Klima3D home"><svg class="brand-mark" viewBox="0 0 678 740" aria-hidden="true" focusable="false"><path d="M0 0 163 77V740L0 639Z" fill="currentColor"></path><path d="M185 181 404 0H677L185 407Z" fill="currentColor"></path><path d="M185 438 279 359 677 723H383L185 539Z" fill="currentColor"></path></svg>klima<span>3D</span></a><nav aria-label="Main navigation"><a href="./index.html" aria-current=page>Overview</a><a href="./docs/index.html" >User guide</a><a href="./methodology/index.html" >Methods</a><a href="./validation/index.html" >Validation</a></nav><div class="nav-tools"><button class="search-open" aria-label="Search documentation">⌕ <span>Search</span><kbd>/</kbd></button><button class="theme-toggle" aria-label="Switch to dark mode" title="Switch appearance">◐</button></div></div></header><main id="main">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <div class="eyebrow">KLIMA3D</div>
+      <h1>Outdoor climate analysis</h1>
+      <p>Calculate solar radiation, surface temperature, wind and thermal comfort from 3D geometry and EPW weather data.</p>
+      <div class="actions">
+        <a class="button" href="./docs/getting-started.html">Getting started</a>
+        <a class="text-link" href="./docs/index.html">User guide →</a>
+      </div>
+      <p class="platforms">Desktop application · Rhino · Grasshopper</p>
+    </div>
+    <figure class="hero-visual">
+      <div class="figure-top"><span>DESKTOP INTERFACE</span><span class="theme-label">LIGHT APPEARANCE</span></div>
+      <a class="screenshot-link" href="./assets/klima3d-light.webp" aria-label="Open full application screenshot">
+        <img class="app-screenshot" src="./assets/klima3d-light.webp" data-light="./assets/klima3d-light.webp" data-dark="./assets/klima3d-dark.webp" alt="Klima3D desktop showing model layers, material assignments, analysis tabs and the sun path" width="2600" height="1496" fetchpriority="high">
+      </a>
+      <figcaption class="figure-caption">Layer assignments and sun-path display in the desktop application.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap section home-workflow">
+    <h2>Study workflow</h2>
+    <ol class="task-steps">
+      <li><a href="./docs/site-setup.html">Prepare the site</a><p>Download a mapped site or import geometry. Set location, north and weather.</p></li>
+      <li><a href="./docs/material-libraries.html">Assign materials and grids</a><p>Check constructions, thermal boundaries, reporting areas and evaluation heights.</p></li>
+      <li><a href="./docs/radiation.html">Run the required analyses</a><p>Review sky, sun, wind and thermal settings before starting the calculation.</p></li>
+      <li><a href="./docs/results.html">Review and export results</a><p>Inspect hours, sensor histories and layer averages. Save the project and export CSV.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap section home-analyses">
+    <h2>Analyses</h2>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Available analyses">
+      <table>
+        <thead><tr><th scope="col">Analysis</th><th scope="col">Inputs to check</th><th scope="col">Results</th></tr></thead>
+        <tbody>
+          <tr><td><a href="./docs/shadows.html">Shadows</a></td><td>Geometry, location, date and time</td><td>Shadows, sun paths and visible sky</td></tr>
+          <tr><td><a href="./docs/radiation.html">Solar radiation</a></td><td>Weather, reporting grid, sky and sun sampling</td><td>Solar energy, irradiance and sun hours</td></tr>
+          <tr><td><a href="./docs/surface-temperature.html">Surface temperature</a></td><td>Constructions, finishes, boundaries and thermal sampling</td><td>Hourly exterior surface temperatures, °C</td></tr>
+          <tr><td><a href="./docs/wind-model.html">Wind</a></td><td>Obstacles, vegetation, terrain and sampling height</td><td>Amplification and hourly wind speed, m/s</td></tr>
+          <tr><td><a href="./docs/comfort.html">Thermal comfort</a></td><td>Weather, surface temperatures, reporting height and wind</td><td>MRT, UTCI and SET, °C</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="wrap section reference-section">
+    <div><h2>Methods and validation</h2><p>Review the physical assumptions and benchmark conditions before applying the results to a project.</p></div>
+    <div class="reference-links">
+      <a href="./methodology/index.html"><strong>Calculation methods</strong><span>Radiation, surface heat balance, diagnostic wind and comfort assumptions.</span></a>
+      <a href="./validation/energyplus.html"><strong>EnergyPlus comparison</strong><span>Hourly temperature errors for isolated surfaces, street canyons and a tower plaza.</span></a>
+      <a href="./validation/wind.html"><strong>Wind validation</strong><span>AIJ wind-tunnel and field measurements, CFD references and known limitations.</span></a>
+    </div>
+  </section>
+</main>
+<footer><a class="brand" href="./index.html" aria-label="Klima3D home"><svg class="brand-mark" viewBox="0 0 678 740" aria-hidden="true" focusable="false"><path d="M0 0 163 77V740L0 639Z" fill="currentColor"></path><path d="M185 181 404 0H677L185 407Z" fill="currentColor"></path><path d="M185 438 279 359 677 723H383L185 539Z" fill="currentColor"></path></svg>klima<span>3D</span></a><p>User documentation</p><div><a href="./docs/index.html">User guide</a><a href="./methodology/index.html">Methods</a><a href="./validation/index.html">Validation</a></div></footer><dialog class="search-dialog"><form method="dialog"><label for="doc-search">Search Klima3D</label><button aria-label="Close search">×</button></form><input id="doc-search" type="search" placeholder="Search documentation, methods, validation…" autocomplete="off"><div class="search-results" aria-live="polite"></div></dialog><script id="site-config" type="application/json">{"base": "./"}</script></body></html>

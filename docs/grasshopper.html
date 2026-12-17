@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Using Klima3D in Grasshopper · Klima3D</title><meta name="description" content="Using Klima3D in Grasshopper — Klima3D user documentation."><meta name="color-scheme" content="light dark"><link rel="canonical" href="https://klima3d.com/docs/grasshopper.html"><link rel="icon" href="../assets/mark.svg?v=3171bcc03f" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css?v=3171bcc03f"><script>try{document.documentElement.dataset.theme=localStorage.getItem('klima3d-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script><script src="../assets/site.js?v=3171bcc03f" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header><div class="nav-wrap"><a class="brand" href="../index.html" aria-label="Klima3D home"><svg class="brand-mark" viewBox="0 0 678 740" aria-hidden="true" focusable="false"><path d="M0 0 163 77V740L0 639Z" fill="currentColor"></path><path d="M185 181 404 0H677L185 407Z" fill="currentColor"></path><path d="M185 438 279 359 677 723H383L185 539Z" fill="currentColor"></path></svg>klima<span>3D</span></a><nav aria-label="Main navigation"><a href="../index.html" >Overview</a><a href="../docs/index.html" aria-current=page>User guide</a><a href="../methodology/index.html" >Methods</a><a href="../validation/index.html" >Validation</a></nav><div class="nav-tools"><button class="search-open" aria-label="Search documentation">⌕ <span>Search</span><kbd>/</kbd></button><button class="theme-toggle" aria-label="Switch to dark mode" title="Switch appearance">◐</button></div></div></header><main id="main" class="doc-layout"><aside class="doc-nav"><a class="eyebrow" href="../docs/index.html">USER GUIDE</a><div class="nav-group">Start</div><a  href="../docs/getting-started.html">Getting started</a><a  href="../docs/installation.html">Installation and updates</a><div class="nav-group">Model setup</div><a  href="../docs/site-setup.html">Site and weather</a><a  href="../docs/file-import.html">Importing a model</a><a  href="../docs/material-libraries.html">Materials and constructions</a><a  href="../docs/analysis-grids.html">Analysis grids</a><div class="nav-group">Analyses</div><a  href="../docs/shadows.html">Shadows and sky exposure</a><a  href="../docs/radiation.html">Solar radiation</a><a  href="../docs/surface-temperature.html">Surface temperature</a><a  href="../docs/wind-model.html">Wind</a><a  href="../docs/comfort.html">Thermal comfort</a><div class="nav-group">Results</div><a  href="../docs/results.html">Results and export</a><a  href="../docs/project-files.html">Saving projects</a><div class="nav-group">Other workflows</div><a  href="../docs/rhino-plugin.html">Rhino</a><a aria-current="page" href="../docs/grasshopper.html">Grasshopper</a><a  href="../docs/local-assistant.html">Local assistant</a><div class="nav-group">Help</div><a  href="../docs/troubleshooting.html">Troubleshooting</a></aside><details class="mobile-doc-nav"><summary>User guide contents</summary><div class="mobile-doc-links"><div class="nav-group">Start</div><a  href="../docs/getting-started.html">Getting started</a><a  href="../docs/installation.html">Installation and updates</a><div class="nav-group">Model setup</div><a  href="../docs/site-setup.html">Site and weather</a><a  href="../docs/file-import.html">Importing a model</a><a  href="../docs/material-libraries.html">Materials and constructions</a><a  href="../docs/analysis-grids.html">Analysis grids</a><div class="nav-group">Analyses</div><a  href="../docs/shadows.html">Shadows and sky exposure</a><a  href="../docs/radiation.html">Solar radiation</a><a  href="../docs/surface-temperature.html">Surface temperature</a><a  href="../docs/wind-model.html">Wind</a><a  href="../docs/comfort.html">Thermal comfort</a><div class="nav-group">Results</div><a  href="../docs/results.html">Results and export</a><a  href="../docs/project-files.html">Saving projects</a><div class="nav-group">Other workflows</div><a  href="../docs/rhino-plugin.html">Rhino</a><a aria-current="page" href="../docs/grasshopper.html">Grasshopper</a><a  href="../docs/local-assistant.html">Local assistant</a><div class="nav-group">Help</div><a  href="../docs/troubleshooting.html">Troubleshooting</a></div></details><article class="prose"><div class="eyebrow">USER GUIDE</div><h1 id="using-klima3d-in-grasshopper">Using Klima3D in Grasshopper</h1>
+<p>The <strong>Klima3D</strong> tab contains site, analysis, comfort and result components. Rhino 8.27 or later running on .NET Core is required.</p>
+<h2 id="start-with-an-example">Start with an example</h2>
+<p>Place <strong>Examples</strong>, choose <strong>Load example…</strong> and select the desktop app's example study, courtyard radiation, building wind, solar panels, a real site from the map or outdoor comfort. More definitions are under <strong>Klima3D examples</strong>: choose <strong>Download from GitHub</strong>. For your own templates, connect a folder or a public GitHub repository address to <strong>Folders</strong>. Examples contain geometry and a Read me panel; Run inputs are initially off.</p>
+<p>Check the connections before substituting project geometry and weather.</p>
+<h2 id="prepare-inputs">Prepare inputs</h2>
+<p><strong>Site</strong> provides <strong>Layers</strong>, <strong>Grid</strong> and <strong>Weather</strong> from the map dialog. Connect them to the corresponding analysis inputs.</p>
+<p>For your own model, use <strong>Scene Layer</strong> for geometry and material roles, <strong>Weather</strong> for an EPW, and <strong>Analysis Grid</strong> for reporting surfaces, spacing and offset. Each component's settings button opens its options; settings are saved with the definition.</p>
+<h2 id="analysis-connections">Analysis connections</h2>
+<div aria-label="Scrollable data table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Main inputs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Radiation</strong></td>
+<td>Layers, grid and weather</td>
+</tr>
+<tr>
+<td><strong>Wind</strong></td>
+<td>Layers, grid and direction</td>
+</tr>
+<tr>
+<td><strong>Surface Temperature</strong></td>
+<td>Layers and weather</td>
+</tr>
+<tr>
+<td><strong>MRT</strong></td>
+<td>Surface temperatures and reporting grid</td>
+</tr>
+<tr>
+<td><strong>UTCI</strong></td>
+<td>MRT and selected wind</td>
+</tr>
+</tbody>
+</table></div>
+<p>Radiation, wind and surface temperature run independently. For comfort, connect <strong>Surface Temperature → MRT → UTCI</strong>, with a compatible wind result when local wind is needed.</p>
+<p>Hours are numbered <strong>0–8759</strong>. Omit Hour for the reporting summary. Check period and statistic in the component settings.</p>
+<h2 id="results">Results</h2>
+<p>Connect <strong>Hourly</strong> to <strong>Hourly Heatmap</strong>, and use <strong>Grid Averages</strong> to report all surfaces or a named layer. Hide unnecessary previews to avoid overlapping meshes and legends.</p>
+<p>Connect <strong>Hourly</strong> or <strong>Wind</strong> to <strong>Export CSV</strong> for the full year or selected days. See <a href="results.html">Results and export</a>.</p>
+<h2 id="save-and-read">Save and read</h2>
+<p>Connect a complete <strong>Hourly</strong>, <strong>Surfaces</strong>, <strong>MRT</strong> or <strong>Wind</strong> result to <strong>Save Results</strong>, supply a path and trigger Save with a Button. Use one result and file per component.</p>
+<p>Load its <code>.k3dresults</code> archive using <strong>Read Results</strong>. <strong>Result</strong> continues the relevant analysis chain, <strong>Hourly</strong> feeds heatmaps and CSV, and <strong>Grid</strong> feeds averages. Changing the displayed hour does not rerun the simulation.</p>
+<p>Relative paths resolve beside the saved definition. Move definitions and archives together. A loaded archive retains its original study settings and weather.</p>
+<h2 id="materials">Materials</h2>
+<p>Use <strong>Construction</strong> for the shared editor or <strong>Material Library</strong> for saved definitions. <strong>Layer Material → Build Construction</strong> also supplies numerical constructions to <strong>Scene Layer</strong>.</p>
+<p>Layers are ordered outside to inside. Thickness inputs are millimetres regardless of Rhino units. See <a href="material-libraries.html">Materials</a>.</p></article><aside class="toc"><span class="eyebrow">ON THIS PAGE</span><a href="#start-with-an-example">Start with an example</a><a href="#prepare-inputs">Prepare inputs</a><a href="#analysis-connections">Analysis connections</a><a href="#results">Results</a><a href="#save-and-read">Save and read</a><a href="#materials">Materials</a></aside></main><footer><a class="brand" href="../index.html" aria-label="Klima3D home"><svg class="brand-mark" viewBox="0 0 678 740" aria-hidden="true" focusable="false"><path d="M0 0 163 77V740L0 639Z" fill="currentColor"></path><path d="M185 181 404 0H677L185 407Z" fill="currentColor"></path><path d="M185 438 279 359 677 723H383L185 539Z" fill="currentColor"></path></svg>klima<span>3D</span></a><p>User documentation</p><div><a href="../docs/index.html">User guide</a><a href="../methodology/index.html">Methods</a><a href="../validation/index.html">Validation</a></div></footer><dialog class="search-dialog"><form method="dialog"><label for="doc-search">Search Klima3D</label><button aria-label="Close search">×</button></form><input id="doc-search" type="search" placeholder="Search documentation, methods, validation…" autocomplete="off"><div class="search-results" aria-live="polite"></div></dialog><script id="site-config" type="application/json">{"base": "../"}</script></body></html>

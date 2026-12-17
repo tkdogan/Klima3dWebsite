@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://klima3d.com/sitemap.xml
