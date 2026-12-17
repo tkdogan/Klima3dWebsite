@@ -1,0 +1,19 @@
+<main id="main" class="wrap section">
+  <div class="eyebrow">REFERENCE RESULTS</div>
+  <h1>Validation</h1>
+  <p class="lead">Comparison conditions, measured errors and known limitations for thermal and wind calculations.</p>
+  <div class="validation-cards">
+    <a href="energyplus.html"><h2>EnergyPlus</h2><p>Eight isolated surface configurations in Ithaca and Los Angeles, plus two street canyons and a tower plaza. Compare matched boundary conditions and product defaults.</p><span class="text-link">Temperature and radiation results →</span></a>
+    <a href="wind.html"><h2>AIJ wind benchmark</h2><p>Cases A–M cover isolated buildings, arrays, districts, vegetation and heated-floor experiments. Compare Klima3D with wind-tunnel and field observations, a background profile and OpenFOAM references.</p><span class="text-link">Wind results and point comparisons →</span></a>
+  </div>
+  <section class="prose">
+    <h2>Using the comparisons</h2>
+    <p>Check the conditions before applying an error range to a project. Matched-boundary thermal tests isolate particular physical effects; they are not the same as results using each program's default convection and radiation.</p>
+    <p>Wind comparisons depend on instrument type and the quantity measured. Scalar speed, horizontal mean-vector speed and signed velocity components must be interpreted separately. Some groups are less accurately predicted by Klima3D than by the undisturbed background profile.</p>
+    <p>Use the <a href="@/methodology/index.html">calculation methods</a> to identify assumptions that affect the project, then check the corresponding benchmark case. Inspect hourly and spatial errors as well as annual averages.</p>
+    <h2>Data and provenance</h2>
+    <p>The thermal tables are recorded comparisons against EnergyPlus 25.2.0. AIJ experimental fixtures and CFD references use release 3.10.1. Klima3D wind predictions for all cases were recalculated on 4 November 2026.</p>
+    <p>Download the <a href="@/assets/energyplus-results.csv">thermal result tables</a>, <a href="@/assets/klima3d-wind-recorded.csv">recorded wind metrics</a>, <a href="@/assets/aij-3.10.1-fixtures.zip">AIJ reference data and citations</a>, or <a href="@/assets/validation-run.json">calculation record</a>. The wind page also provides per-point predictions.</p>
+    <p>The listed errors apply to the stated cases and conditions. They are not certification or acceptance limits for other studies.</p>
+  </section>
+</main>

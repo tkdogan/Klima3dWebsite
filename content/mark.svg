@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="678" height="740" viewBox="0 0 678 740" role="img" aria-labelledby="title desc">
+  <title id="title">Klima3D K</title>
+  <desc id="desc">Three geometric plates forming a K, traced from the supplied cleaned geometry.</desc>
+  <style>svg { color: #2e76cf; } @media (prefers-color-scheme: dark) { svg { color: #91bdff; } }</style>
+  <path id="stem" fill="currentColor" d="M0 0 163 77V740L0 639Z"/>
+  <path id="upper-arm" fill="currentColor" d="M185 181 404 0H677L185 407Z"/>
+  <path id="lower-arm" fill="currentColor" d="M185 438 279 359 677 723H383L185 539Z"/>
+</svg>

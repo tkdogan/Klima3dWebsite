@@ -1,0 +1,318 @@
+{
+  "source_commit": "ff29cb6bdaf0e2065a23773e71348b440c176836",
+  "aij_release": "3.10.1",
+  "runs": [
+    {
+      "label": "EnergyPlus isolated surfaces and default AIJ cases",
+      "command": "dotnet test Klima3D.Tests --filter FullyQualifiedName~EnergyPlusValidationTests|FullyQualifiedName~AijWindValidation",
+      "start": "2026-11-04T14:38:19.5813720+01:00",
+      "finish": "2026-11-04T14:39:25.1050210+01:00",
+      "counts": {
+        "total": "35",
+        "executed": "34",
+        "passed": "34",
+        "failed": "0",
+        "error": "0",
+        "timeout": "0",
+        "aborted": "0",
+        "inconclusive": "0",
+        "passedButRunAborted": "0",
+        "notRunnable": "0",
+        "notExecuted": "0",
+        "disconnected": "0",
+        "warning": "0",
+        "completed": "0",
+        "inProgress": "0",
+        "pending": "0"
+      },
+      "results": [
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"L\")",
+          "outcome": "Passed",
+          "duration": "00:00:12.7608129"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.SurfaceTemperatureMatchesEnergyPlusAsShipped(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:02.0457325"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.GroundBoundaryDepthAndWaveAreMeasured(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3503525"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.BuoyancyIsWorthItsIteration(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.7241796"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"K\")",
+          "outcome": "Passed",
+          "duration": "00:00:05.6775695"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.ConvectionCorrelationsComparedAgainstEnergyPlus(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.0610026"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"H\")",
+          "outcome": "Passed",
+          "duration": "00:00:03.3400175"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.ConvectionCorrelationsComparedAgainstEnergyPlus(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.0672389"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.EvaporativeSinkCoolsWhereItShould(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3126889"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"J\")",
+          "outcome": "Passed",
+          "duration": "00:00:02.8119096"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.SurfaceTemperatureMatchesEnergyPlusOnItsOwnRadiation(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3592080"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.EnergyPlusDoe2ReproducesTheReferenceCoefficient(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3050724"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.EvaporativeSinkCoolsWhereItShould(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3000028"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"A\")",
+          "outcome": "Passed",
+          "duration": "00:00:02.0665383"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"M\")",
+          "outcome": "Passed",
+          "duration": "00:00:07.7167452"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.SurfaceTemperatureMatchesEnergyPlusOnItsOwnEverything(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.8783630"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.GroundBoundaryDepthAndWaveAreMeasured(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3761162"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.IncidentShortwaveComponentsMatchEnergyPlus(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.8034343"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.IncidentShortwaveComponentsMatchEnergyPlus(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.6745994"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.EnergyPlusDoe2ReproducesTheReferenceCoefficient(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3139383"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.GroundReflectedSolarTracksTheSiteAlbedo",
+          "outcome": "Passed",
+          "duration": "00:00:00.8331601"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurementAtDistrictScale",
+          "outcome": "NotExecuted",
+          "duration": "00:00:00.0010000"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.CommittedDataMatchesTheReleaseManifest",
+          "outcome": "Passed",
+          "duration": "00:00:00.0263111"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.SurfaceTemperatureMatchesEnergyPlusOnItsOwnEverything(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.8731692"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.RainIsAModelDifferenceWorthKnowing(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6928828"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"I\")",
+          "outcome": "Passed",
+          "duration": "00:00:10.2376612"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.SurfaceTemperatureMatchesEnergyPlusAsShipped(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.8597065"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.IncidentShortwaveMatchesEnergyPlus(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.7579424"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.IncidentShortwaveMatchesEnergyPlus(climateKey: \"losangeles\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.7968364"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.InternalTransferFunctionMeetsItsSteadyStateLimits",
+          "outcome": "Passed",
+          "duration": "00:00:00.0011715"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.RainIsAModelDifferenceWorthKnowing(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.5075693"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"B\")",
+          "outcome": "Passed",
+          "duration": "00:00:03.8026006"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.SurfaceTemperatureMatchesEnergyPlusOnItsOwnRadiation(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3532791"
+        },
+        {
+          "name": "Klima3D.Tests.EnergyPlusValidationTests.BuoyancyIsWorthItsIteration(climateKey: \"ithaca\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.9137337"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"G\")",
+          "outcome": "Passed",
+          "duration": "00:00:16.4941593"
+        }
+      ]
+    },
+    {
+      "label": "Complete AIJ benchmark",
+      "command": "KLIMA3D_AIJ_DISTRICTS=1 KLIMA3D_AIJ_DUMP=<output> dotnet test Klima3D.Tests --filter FullyQualifiedName~AijWindValidation",
+      "start": "2026-11-04T14:46:45.0918080+01:00",
+      "finish": "2026-11-04T14:54:12.9704120+01:00",
+      "counts": {
+        "total": "14",
+        "executed": "14",
+        "passed": "14",
+        "failed": "0",
+        "error": "0",
+        "timeout": "0",
+        "aborted": "0",
+        "inconclusive": "0",
+        "passedButRunAborted": "0",
+        "notRunnable": "0",
+        "notExecuted": "0",
+        "disconnected": "0",
+        "warning": "0",
+        "completed": "0",
+        "inProgress": "0",
+        "pending": "0"
+      },
+      "results": [
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"J\")",
+          "outcome": "Passed",
+          "duration": "00:00:02.4391766"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"H\")",
+          "outcome": "Passed",
+          "duration": "00:00:03.0352199"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"I\")",
+          "outcome": "Passed",
+          "duration": "00:00:10.1451961"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"G\")",
+          "outcome": "Passed",
+          "duration": "00:00:15.9998268"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.CommittedDataMatchesTheReleaseManifest",
+          "outcome": "Passed",
+          "duration": "00:00:00.0263600"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"M\")",
+          "outcome": "Passed",
+          "duration": "00:00:07.2579985"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"A\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.9370428"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"B\")",
+          "outcome": "Passed",
+          "duration": "00:00:03.5883849"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurementAtDistrictScale(id: \"C\")",
+          "outcome": "Passed",
+          "duration": "00:00:35.4064517"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurementAtDistrictScale(id: \"E\")",
+          "outcome": "Passed",
+          "duration": "00:01:26.9080155"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"L\")",
+          "outcome": "Passed",
+          "duration": "00:00:12.6039726"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurement(id: \"K\")",
+          "outcome": "Passed",
+          "duration": "00:00:05.8392269"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurementAtDistrictScale(id: \"F\")",
+          "outcome": "Passed",
+          "duration": "00:03:13.5121927"
+        },
+        {
+          "name": "Klima3D.Tests.Wind.Validation.Aij.AijWindValidationTests.RockleModelAgainstMeasurementAtDistrictScale(id: \"D\")",
+          "outcome": "Passed",
+          "duration": "00:01:08.7099379"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "A.csv": "6b5868327be7ba3a76571a1043d4813e9ae7dcbb2df46cc9e60a6f0a574fd08b",
+    "B.csv": "11ee73c01f673c76a82b3a931933fe9d92ed1ff8c370f53a650551ae9c04eae0",
+    "C.csv": "a179e089ca9cce1a306d37262b11e43f54dd2459c234f1595d0ba3b787998206",
+    "D.csv": "78a1d043cf873a7827fc249f55f9f2a7bdb568a68f40932411a587a0209ed044",
+    "E.csv": "e41112fac8afbf73f634f5f2cfbfeddd0271d41cdd5c8409a568cdd331bc80e1",
+    "F.csv": "2d733063599ae162a52f34ba3ca83e4663deada6184c99b32eb5af564b7291f2",
+    "G.csv": "764666a605f659eb58b0970f2e24d80c9d1c1cfa76fde1c8ae8710cb742fd38d",
+    "H.csv": "ceb3bb60f4508e3904f21aa3b6a1ba81621c500dbda6759c29c45475d4510cd7",
+    "I.csv": "b2444dddf388fd1e047e8e0888cde07bc8025b858ecedf5dd9987aed1ba21586",
+    "J.csv": "f740f4fad999f67e3352894091343bd6b246ca8032ae87315cbdbe715333714e",
+    "K.csv": "93a412b9fb355786b62a8cc48cb2e6c6cef4122c3dbea80d927f9e7830e2cb2f",
+    "L.csv": "fb83798d7caa895eaf122c2928484f4e96e542aa42d0cf2efc47a122d1521e73",
+    "M.csv": "8f107fcd2f2e8e3e9a2bd021a7f713b34b75bd95713ad2170ad17a60537c2a35"
+  }
+}
